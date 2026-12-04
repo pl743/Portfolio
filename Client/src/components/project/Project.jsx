@@ -40,8 +40,8 @@ const projects = [
     description: 'A full-stack healthcare management platform that simplifies doctor appointments, lab test bookings, and medicine availability through a Smart Care Journey, real-time stock tracking, secure health record sharing, and intelligent appointment management for a seamless patient experience.',
     techStack: ['React', 'CSS', 'Node.js', 'Express.js', 'MongoDB'],
     github: 'https://github.com/pl743/MediMitra.git',
-    demo: '',
-    status: 'In Progress',
+    demo: 'medi-mitra-peach.vercel.app',
+    status: 'Project',
   },
   {
     id: 5,
