@@ -30,7 +30,7 @@ const projects = [
     description: 'A responsive portfolio website showcasing my skills, projects, education and experience, with resume downloads and a contact section.',
     techStack: ['React', 'CSS', 'Node.js', 'Express.js', 'MongoDB'],
     github: 'https://github.com/pl743/Portfolio.git',
-    demo: 'parth-lavti.vercel.app',
+    demo: 'http://parth-lavti.vercel.app/',
     status: 'Project.',
   },
   {
@@ -40,7 +40,7 @@ const projects = [
     description: 'A full-stack healthcare management platform that simplifies doctor appointments, lab test bookings, and medicine availability through a Smart Care Journey, real-time stock tracking, secure health record sharing, and intelligent appointment management for a seamless patient experience.',
     techStack: ['React', 'CSS', 'Node.js', 'Express.js', 'MongoDB'],
     github: 'https://github.com/pl743/MediMitra.git',
-    demo: 'medi-mitra-peach.vercel.app',
+    demo: 'http://medi-mitra-peach.vercel.app/',
     status: 'Project',
   },
   {
